@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menuju Baitullah</title>
-
-  <!-- Tambahkan script Meta Pixel di bawah ini -->
+  
+  <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -15,18 +15,24 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '828808229668152');
+    fbq('init', '828808229668152'); // Ganti dengan Pixel ID lu
     fbq('track', 'PageView');
   </script>
   <noscript>
-    <img height="1" width="1" 
-    src="https://www.facebook.com/tr?id=828808229668152&ev=PageView
-    &noscript=1"/>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=828808229668152&ev=PageView&noscript=1"/>
   </noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 
-<body>
-  <h1>Selamat datang di Menuju Baitullah</h1>
+<body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
+  <h1>Selamat datang di <span style="color:#0078ff;">Menuju Baitullah</span></h1>
   <p>Landing page percobaan untuk Meta Pixel.</p>
+  
+  <button 
+    onclick="fbq('track', 'Lead'); alert('Event Lead terkirim ke Meta Pixel!');"
+    style="padding: 10px 20px; background: #0078ff; color: white; border: none; border-radius: 8px; cursor: pointer;">
+    Coba Kirim Event Pixel
+  </button>
 </body>
 </html>
